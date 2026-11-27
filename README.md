@@ -4,7 +4,7 @@ Implementação do algoritmo **Q-Learning** para um agente aprender sozinho a jo
 
 Trabalho do teste diagnóstico de Aprendizado por Reforço.
 
-- **Vídeo de apresentação:** [colar o link aqui]
+- **Vídeo de apresentação:** https://drive.google.com/file/d/1ofx4xtM13r27YFQxF_yqq_9_Ng3j3syc/view?usp=sharing
 - **Autora:** Ester
 
 ## Referência
